@@ -1,0 +1,40 @@
+version: 1
+disable_existing_loggers: False
+formatters:
+  simple:
+    format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  json:
+    format: "%(message)s"
+    class: pythonjsonlogger.jsonlogger.JsonFormatter
+
+handlers:
+  console:
+    class: logging.StreamHandler
+    level: INFO
+    formatter: simple
+    stream: ext://sys.stdout
+#  file:
+#    class: logging.RotatingFileHandler
+#    level: INFO
+#    formatter: json
+#    filename: /var/log/security_analyzer.log
+#    maxBytes: 10485760
+#    backupCount: 3
+
+loggers:
+  security_log_analyzer:
+    level: INFO
+    handlers: [console]
+    propagate: no
+  log_ingestor:
+    level: INFO
+    handlers: [console]
+    propagate: no
+  monitor:
+    level: INFO
+    handlers: [console]
+    propagate: no
+
+root:
+  level: WARNING
+  handlers: [console]
