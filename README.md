@@ -72,10 +72,3 @@ The system is containerized with Docker Compose:
     make test
     ```
 
-## Relevance for DevOps/SecOps
-
-This project demonstrates core competencies:
-*   **Infrastructure as Code**: Dockerized environment with healthchecks and networking.
-*   **Database Optimization**: Advanced schema design for time-series data.
-*   **Automation**: ETL pipelines and Makefile workflows.
-*   **Observability**: Structured logging and metrics monitoring.
